@@ -248,14 +248,6 @@ export default function TranslationApp() {
           </Card>
         )}
       </div>
-      <footer className="mt-10">
-        <div className="max-w-4xl mx-auto backdrop-blur-md bg-white/10 border border-white/20 rounded-2xl p-4 text-center shadow-lg">
-          <p className="text-sm text-white tracking-wide">
-            © {new Date().getFullYear()} Developed by 
-            <span className="font-semibold"> Sai Aravind</span>
-          </p>
-        </div>
-      </footer>
     </div>
   );
 }
